@@ -40,5 +40,5 @@ In vue js we have three built in elements which are used for specific tasks they
 **<template>**
    The` <template> `tag is used as a placeholder when we want to use a built-in directive(v-if,v-elseif the conditional directives) without rendering an element in the DOM
 
-  ex:<template v-if="conditionalvariable"></template>
+  ex:`<template v-if="conditionalvariable"></template>`
    
