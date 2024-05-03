@@ -1,8 +1,8 @@
 Built-In Attributes :
     In Vue.js we have three built in attributes which are used to refer objects and components. They are
-       1.is Attribute
-       2.key attribute
-       3.ref attribute
+     1.  is Attribute
+     2.  key attribute
+     3.  ref attribute
 
 ### 'is' Attribute =>
        'is' attribute used with built in component <component> the below are two ways we majorly use 'is'
