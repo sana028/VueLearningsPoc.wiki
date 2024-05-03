@@ -24,17 +24,21 @@ In vue js we have three built in elements which are used for specific tasks they
       there more ways we can send the text to child component if we want to send multiple data to child component using template with a name for the context will it render the slot differently where we want. 
 
 ###   parent:
-###    `  <childcomponent>`
-###         `<template #header>`
-###            `<div>something</div>`
-###         `</template>`
-###        `<p>hello</p>`
-###      `</childcomponent>`
+    `  <childcomponent>`
+         `<template #header>`
+            `<div>something</div>`
+         `</template>`
+        `<p>hello</p>`
+      `</childcomponent>`
 
 ### child:
-###   ` <slot name="header">`
-###    `<slot/> //it takes those data which is without template and name `
-###  
+   ` <slot name="header">`
+    `<slot/> //it takes those data which is without template and name `
+  
 
 
 **<template>**
+   The` <template> `tag is used as a placeholder when we want to use a built-in directive(v-if,v-elseif the conditional directives) without rendering an element in the DOM
+
+  ex:<template v-if="conditionalvariable"></template>
+   
