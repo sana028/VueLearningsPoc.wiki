@@ -17,6 +17,7 @@ with out repetition. but we don't use key the elements all are mixed up and the 
 
 'ref' attribute =>
         'ref' attribute , ref is used to get the reference of a element or a child component.
+
         for example :` <p ref="el"> hello world</p>`
         In above example the using this.$ref object we can get the p Dom data and we can modify it dynamically.
         **`this.$ref.el="welcome" `**       
