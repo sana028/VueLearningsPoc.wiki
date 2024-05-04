@@ -8,8 +8,8 @@ In vue js we have five built in components which are used to
 *  Dynamic components toggling via the <component> special element
 * Changing the special key attribute
 ### ex:<Transition>
-###        <p v-if="exists">hello</p>
-###     </Transition>
+        <p v-if="exists">hello</p>
+    </Transition>
 
 
 `<Transitiongroup>` :
