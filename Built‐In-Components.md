@@ -32,9 +32,9 @@ In vue js we have few built in components which are used to change the component
        The built-in `<KeepAlive>` component is used around dynamic components to cache the components when they are not active, so that their state is kept.
 
      ###  ex: 
-###         <KeepAlive>
-###           <component :is="active-comp"/>
-###         </keepAlive>
+       <KeepAlive>
+          <component :is="active-comp"/>
+         </keepAlive>
 
 when we are doing like above if we any component is active and we changed that component to other at the time  it will cache the state of that deactivating component 
 
