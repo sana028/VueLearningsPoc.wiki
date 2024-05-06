@@ -4,8 +4,8 @@ vue has a some directives which are used commonly in vue js
 
    using v-bind to element we can bind the class , styles and we can send props to child component using v-bind.
     the shortcut symbol for v-bind is ':'
-  
- ###   ex: <div :style="{color:'blue'}"></div>
+`  `
+  `ex: <div :style="{color:'blue'}"></div>`
 
 2.v-on =>
     using v-on we can bind a event to a specific element to perform some functionality when user click on something or any modification on user data.
