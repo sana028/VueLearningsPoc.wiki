@@ -41,5 +41,15 @@ where the style attribute will be add on li element.it is read only property.
    
 Methods:
     
- ###  $emit: emit is used to send a custom method which will trigger events or methods and listening those event or methods between parent and child component
+ ###  $emit:
 
+ emit is used to send a custom method which will trigger events or methods and listening those event or methods between parent and child component
+
+ ###  $nextTick:
+      $nextTick() method will render after DOM update cycle is completed. 
+      ex: if we have some api functionality like posting some data to db we can use nexttick in this scenarios
+          like once the api posting and rendering DOM completed we can show a popup like the data is updated  
+
+     
+### $watch:
+     The $watch method is useful when you need to set up watchers outside of a component, such as in the root Vue instance, or when you need to watch properties that are not directly associated with a component.
