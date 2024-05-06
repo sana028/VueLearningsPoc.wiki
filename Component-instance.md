@@ -17,11 +17,11 @@ where the style attribute will be add on li element.it is read only property.
       $data object holds the all state properties as a object. The $data object is used when we need to explicitly state that we are referring to a property in the data part .
    ### ex: we can use it when we want reset the all the fields to default.
 
-    ###  ###    $el :
-###            The $el object represents the root DOM node of the Vue component.
+    ###    $el :
 
-###             The $el object does not exist until the Vue application is mounted.
-###       usage : when we have more html root elements using $el we can explicitly add styles.
+           The $el object represents the root DOM node of the Vue component.
+        The $el object does not exist until the Vue application is mounted.
+      usage : when we have more html root elements using $el we can explicitly add styles.
 
          ###     ex: 
         mounted() {
