@@ -7,9 +7,9 @@ objects :
        $attr object used to add fall thorugh data from  the place where component called.
        
 ### ex:
- <child style="background: 'green' />
- in child component: using $attr
-  <li v-bind=$attr />
+    <child style="background: 'green' />
+     in child component: using $attr
+    <li v-bind=$attr />
 
 where the style attribute will be add on li component
 
