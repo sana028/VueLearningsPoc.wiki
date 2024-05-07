@@ -1,0 +1,1 @@
+In vue js to use router we have vue-router package 
