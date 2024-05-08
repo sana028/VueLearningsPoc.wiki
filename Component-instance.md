@@ -15,7 +15,8 @@ where the style attribute will be add on li element.it is read only property.
 
 ###       $data:
       $data object holds the all state properties as a object. The $data object is used when we need to explicitly state that we are referring to a property in the data part .
-   ### ex: we can use it when we want reset the all the fields to default.
+   ` ex: we can use it when we want reset the all the fields to default.`
+
 
     ###    $el :
 
