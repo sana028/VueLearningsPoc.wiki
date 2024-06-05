@@ -4,6 +4,8 @@ Firebase=>
 1. 3.why we are using it when we have relational database.
 1. 4.what type of applications we can use it.
 
+index based 👍 
+
 `low latency 👍 `
 `Low latency synchronization refers to the process of coordinating data or activities between multiple systems or components with minimal delay.`
 
