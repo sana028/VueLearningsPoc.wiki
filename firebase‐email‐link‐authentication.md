@@ -43,7 +43,7 @@ we have three in-built functions to implement the email link authentication
 
 2.After sign-in email sent , click on link which is provided in email it will redirect to the url which you are provided at the time of sending email 
    after that you need to verify the email 
-![image](https://github.com/sana028/VueLearningsPoc/assets/81807673/fccc0278-9661-4cfd-bc9b-6daa18d7cc96)
+![image](https://github.com/sana028/VueLearningsPoc/assets/81807673/a4263443-706f-4b62-bcfb-ee9fe857e2de)
  
 clicking on the verify email I will send the email which is provided initially with in another two built in methods from firebase 
 
@@ -66,4 +66,16 @@ clicking on the verify email I will send the email which is provided initially w
 `}` 
 
  **isSignInWithEmailLink**  =>
-          This will checks if an incoming link is a sign-in with email link suitable for [signInWithEmailLink]
+          This will checks if an incoming link is a sign-in with email link or not if not it will give an error.
+
+**signInWithEmailLink**=>
+
+       Asynchronously signs in using an email and sign-in email link.
+
+
+       If no link is passed, the link is inferred from the current URL.
+
+       Fails with an error if the email address is invalid or OTP in email link expires.
+
+       This method is not supported by [Auth] instances created with a @firebase/app#FirebaseServerApp.
+
