@@ -15,9 +15,9 @@ we have three in-built functions to implement the email link authentication
 
   `const actionCodeOptions = {`
 
-    `url: import.meta.env.VITE_WEBSITE_PATH + '/verify-email',`
+    url: import.meta.env.VITE_WEBSITE_PATH + '/verify-email',
 
-    `handleCodeInApp: true,`
+    handleCodeInApp: true,
 
   `}`
 
