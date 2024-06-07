@@ -11,12 +11,12 @@ we have three in-built functions to implement the email link authentication
       we need to provide email verification url to this method it will add in sign-in email link 
 
 
-     ### const signIn = async () => {
- ` const actionCodeOptions = {`
+ `const signIn = async () => {`
+  `const actionCodeOptions = {`
     `url: import.meta.env.VITE_WEBSITE_PATH + '/verify-email',`
     `handleCodeInApp: true,`
   `}`
- ` v$.value.$touch();`
+  `v$.value.$touch();`
   `if (!v$.value.$invalid) {`
     `console.log('hello');`
     `try {`
@@ -28,4 +28,4 @@ we have three in-built functions to implement the email link authentication
     `} catch (error) {`
       `console.error(error);`
     `}`
-  }
+  `}`
