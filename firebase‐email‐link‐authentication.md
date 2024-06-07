@@ -17,13 +17,11 @@ we have three in-built functions to implement the email link authentication
     `handleCodeInApp: true,`
   `}`
   `v$.value.$touch();`
-
   `if (!v$.value.$invalid) { try {`
       `await sendSignInLinkToEmail(auth, emailAddress.value, actionCodeOptions);`
       `store.userEmail = emailAddress.value;`
       `localStorage.setItem('email', emailAddress.value)`
       `alert('Sign-in link sent! to your email')`
-
     `} catch (error) {`
       `console.error(error);`
     `}`
