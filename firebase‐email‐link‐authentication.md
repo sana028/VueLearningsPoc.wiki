@@ -18,7 +18,6 @@ we have three in-built functions to implement the email link authentication
   `}`
   `v$.value.$touch();`
   `if (!v$.value.$invalid) {`
-    `console.log('hello');`
     `try {`
       `await sendSignInLinkToEmail(auth, emailAddress.value, actionCodeOptions);`
       `store.userEmail = emailAddress.value;`
