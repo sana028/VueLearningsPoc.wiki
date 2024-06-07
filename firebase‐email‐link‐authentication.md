@@ -40,3 +40,30 @@ we have three in-built functions to implement the email link authentication
 
     `}`
   `}`
+
+2.After sign-in email sent , click on link which is provided in email it will redirect to the url which you are provided at the time of sending email 
+   after that you need to verify the email 
+![image](https://github.com/sana028/VueLearningsPoc/assets/81807673/fccc0278-9661-4cfd-bc9b-6daa18d7cc96)
+ 
+clicking on the verify email I will send the email which is provided initially with in another two built in methods from firebase 
+
+`const verifyLogin=async()=>{`
+ 
+    `const email = localStorage.getItem('email');`
+      `if (isSignInWithEmailLink(auth, window.location.href)) {`
+        `try {`
+          `await signInWithEmailLink(auth, email, window.location.href);`
+          `alert('Successfully signed in!');`
+          `store.userEmail=email;`
+          `localStorage.removeItem('email');`
+          
+          `router.push('/home/search'); // Redirect to the desired page`
+        `} catch (error) {`
+          `console.error('Error verifying email link:', error);`
+        `}`
+      `}`
+
+`}` 
+
+ **isSignInWithEmailLink**  =>
+          This will checks if an incoming link is a sign-in with email link suitable for [signInWithEmailLink]
