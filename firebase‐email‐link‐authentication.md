@@ -9,21 +9,21 @@ we have three in-built functions to implement the email link authentication
 1. **sendSignInLinkToEmail** : 
       The sign-in operation has to always be completed in the app unlike other out of band email actions (password reset and email verifications). This is because, at the end of the flow, the user is expected to be signed in and their Auth state persisted within the app.
       we need to provide email verification url to this method it will add in sign-in email link 
-          ``const signIn = async () => {`
-  `const actionCodeOptions = {`
-    `url: 'http://localhost:3000/verify-email',`
-    `handleCodeInApp: true,`
-  `}`
-  `v$.value.$touch();`
-  `if (!v$.value.$invalid) {`
-    `console.log('hello');`
-    `try {`
-      `await sendSignInLinkToEmail(auth, emailAddress.value, actionCodeOptions);`
-      `store.userEmail = emailAddress.value;`
-      `localStorage.setItem('email', emailAddress.value)`
-      `alert('Sign-in link sent! to your email')`
+          `### `const signIn = async () => {`
+###   `const actionCodeOptions = {`
+###     `url: 'http://localhost:3000/verify-email',`
+###     `handleCodeInApp: true,`
+###   `}`
+###   `v$.value.$touch();`
+###   `if (!v$.value.$invalid) {`
+###     `console.log('hello');`
+###     `try {`
+###       `await sendSignInLinkToEmail(auth, emailAddress.value, actionCodeOptions);`
+###       `store.userEmail = emailAddress.value;`
+###       `localStorage.setItem('email', emailAddress.value)`
+###       `alert('Sign-in link sent! to your email')`
 
-    `} catch (error) {`
-      `console.error(error);`
-    `}`
-  `}``
+###     `} catch (error) {`
+###       `console.error(error);`
+###     `}`
+###   `}``
