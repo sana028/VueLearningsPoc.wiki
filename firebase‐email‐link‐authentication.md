@@ -12,7 +12,7 @@ we have three in-built functions to implement the email link authentication
 
 
 
- ### const signIn = async () => {
+ const signIn = async () => {
   const actionCodeOptions = {
     url: import.meta.env.VITE_WEBSITE_PATH + '/verify-email',
     handleCodeInApp: true,
