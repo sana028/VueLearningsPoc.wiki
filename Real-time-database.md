@@ -38,4 +38,11 @@ firebase real time database is a cloud hosted database,  unlike the SQL database
 2.In cloud firestore , Scales completely automatically. Scaling limits are around 1 million concurrent connections and 10,000 writes/second.  
 
 ### Security 
+1.In real time database the security rules follow cascading rules that means the higher level rules will apply for the  lower level rules.
+  In cloud firestore the security rules follow non-cascading rules that means the rules are work independently for each level.
+
+2.In real time database the authorization and validation rules are work seperatly.
+ In cloud firestore the authorization and validation rules work together .
+
+
  
