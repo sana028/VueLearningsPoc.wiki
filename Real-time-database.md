@@ -1,4 +1,4 @@
-Real time database =>
+### Real time database 
 
 firebase real time database is a cloud hosted database,  unlike the SQL database it store the data in JSON format.it will store the data in JSON tree upto 32 levels. it is useful for simple data model applications.
 
@@ -38,3 +38,4 @@ firebase real time database is a cloud hosted database,  unlike the SQL database
 2.In cloud firestore , Scales completely automatically. Scaling limits are around 1 million concurrent connections and 10,000 writes/second.  
 
 ### Security 
+ 
