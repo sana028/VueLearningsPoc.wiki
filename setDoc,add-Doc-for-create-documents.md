@@ -5,7 +5,9 @@ In cloud firestore database we can create documents inside collections using two
 ### setDoc 
 
 1.setDoc is used to create a document with customized document name.
-2.setDoc is useful to create a document when the document doesn't exist, if it exists it will act like update that mean rather than creating another duplicate it will update existed document data.
+
+2.setDoc is useful to create a document when the document doesn't exist, if it exists it will act like update that mean rather than creating another 
+duplicate it will update existed document data.
 
 ### Syntax:
 `await setDoc(doc(db,'collection-name','document-name'),data)`
