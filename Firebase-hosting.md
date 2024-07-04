@@ -5,3 +5,37 @@ firebase hosting is a fully managed hosting service for static and dynamic conte
 ### Build then host your microservices, API, and forms
 
 Pair Firebase Hosting with [Cloud Functions](https://firebase.google.com/docs/functions) to build microservices using the Express.js framework.
+
+we can host the api's and functions also.
+
+To connect local directory with your firebase project .
+
+```
+firebase init hosting
+```
+
+choose configurations according to you needs.
+
+if you want deploy only hosting 
+
+```
+firebase deploy --only hosting
+```
+
+### preview and share
+
+if we want to see our local changes by others we can deploy the changes in a preview channel URL which is a temporary URL. 
+
+once we deploy the app at preview channel 
+```
+firebase hosting:channel:deploy channel-Id
+``` 
+
+this will generate a temporary url which can sharable to any one. This preview URL can be connect with your real time db.
+
+
+### Add predeploy and postdeploy scripted tasks
+You can optionally connect shell scripts to the firebase deploy command to perform predeploy or postdeploy tasks. For example, a postdeploy hook could notify administrators of new site content deploys. Refer to the [Firebase CLI documentation](https://firebase.google.com/docs/cli#hooks) for more details.
+
+### Serving over HTTPS
+Firebase Hosting is SSL-only, meaning that content is only served over HTTPS.
