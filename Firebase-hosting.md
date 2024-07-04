@@ -39,3 +39,11 @@ You can optionally connect shell scripts to the firebase deploy command to perfo
 
 ### Serving over HTTPS
 Firebase Hosting is SSL-only, meaning that content is only served over HTTPS.
+
+The multisite feature supports a maximum of 36 sites per Firebase project.
+
+### Note
+
+Note the following about connecting custom domains:
+Each custom domain can only be connected to one Hosting site.
+Each custom domain is limited to having 20 subdomains per apex domain, due to SSL certificate minting limits.
