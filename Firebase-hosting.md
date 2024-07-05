@@ -47,3 +47,13 @@ The multisite feature supports a maximum of 36 sites per Firebase project.
 Note the following about connecting custom domains:
 Each custom domain can only be connected to one Hosting site.
 Each custom domain is limited to having 20 subdomains per apex domain, due to SSL certificate minting limits.
+
+
+### Specify which files to deploy 
+
+in firebase .json, in hosting object we can define which will ignore at the time of deployment so using this way we can deploy those files which are 
+needed.
+
+Configure rewrites
+Optional
+Use a rewrite to show the same content for multiple URLs.
