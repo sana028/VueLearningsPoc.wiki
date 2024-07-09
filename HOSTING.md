@@ -3,7 +3,9 @@ hosting refers to a service for storing and maintaining the files for one or mor
 #### Shared Hosting:
 
 Definition: Multiple websites share the same server and its resources (CPU, RAM, disk space).
+
 Pros: Cost-effective, easy to set up.
+
 Cons: Limited resources, less control, possible performance issues due to other websites on the same server.
 
 #### Virtual Private Server (VPS) Hosting:
@@ -12,7 +14,7 @@ Definition: A single physical server divided into multiple virtual servers, each
 Pros: More control, better performance than shared hosting, scalable.
 Cons: More expensive than shared hosting, requires technical knowledge to manage.
 
-Dedicated Hosting:
+#### Dedicated Hosting:
 
 Definition: A server dedicated to a single website or application.
 Pros: Full control, high performance, better security.
